@@ -36,5 +36,6 @@ plugins {
 // This should match the folder name of the project, or else IDEA may complain (see https://youtrack.jetbrains.com/issue/IDEA-317606)
 rootProject.name = 'SelectiveBounds'
 include("common")
-include("fabric")
+// Local 26.4 fork builds NeoForge only.
+// include("fabric")
 include("neoforge")
